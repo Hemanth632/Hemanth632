@@ -1,13 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="308" viewBox="0 0 1120 308" role="img" aria-labelledby="title">
 <title id="title">Hemanth Devarenti • Web and iOS developer</title>
-<style>text{font-family:Consolas,"Liberation Mono",monospace} .cursor{animation:blink 1.3s steps(1) infinite}@keyframes blink{60%{opacity:.12}}@media(prefers-reduced-motion:reduce){.cursor{animation:none}}</style>
+<style>
+text{font-family:Consolas,"Liberation Mono",monospace}
+@media (prefers-reduced-motion:no-preference){
+.cmd{animation:type .65s steps(6) both}
+.skills{animation:type 1.95s steps(40) .8s both}
+.cursor{animation:travel 1.95s steps(40) .8s both,blink 1.2s steps(1) 2.8s infinite}
+.prompt{animation:glow 3s ease-in-out infinite}
+}
+@keyframes type{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes travel{from{transform:translateX(-640px)}to{transform:translateX(0)}}
+@keyframes blink{60%{opacity:.12}}
+@keyframes glow{50%{stroke:#79b8fc;transform:translateX(6px)}}
+</style>
+<defs><clipPath id="a"><rect class="cmd" width="110" height="42"/></clipPath>
+<clipPath id="b"><rect class="skills" width="640" height="41"/></clipPath></defs>
 <rect x="1" y="1" width="1118" height="306" rx="21" fill="#101820" stroke="#32464f" stroke-width="2"/>
 <path d="M2 55H1118" stroke="#32464f" stroke-width="2"/>
 <circle cx="36" cy="29" r="8" fill="#fc847b"/><circle cx="63" cy="29" r="8" fill="#f7cc76"/><circle cx="90" cy="29" r="8" fill="#78daaa"/>
 <text x="560" y="36" text-anchor="middle" fill="#9eb2c0" font-size="20">hemanth@github  ~/portfolio</text>
-<text x="47" y="112" fill="#91efbb" font-size="30">$ whoami</text>
+<text x="47" y="112" fill="#91efbb" font-size="30">$</text><g transform="translate(83 81)" clip-path="url(#a)"><text y="31" font-size="30" textLength="108" lengthAdjust="spacingAndGlyphs" fill="#91efbb">whoami</text></g>
 <text x="43" y="195" fill="#f1f6fa" font-weight="bold" font-size="72" letter-spacing="-3">Hemanth Devarenti</text>
-<text x="47" y="258" fill="#95edbb" font-size="27">&gt; Web + iOS   /   React · TypeScript · SwiftUI</text>
-<rect class="cursor" x="802" y="235" width="14" height="28" fill="#91efbb"/>
-<g stroke="#91efbb" fill="none" stroke-width="12" stroke-linecap="square"><path d="M926 135l42 42-42 42"/><path d="M982 219h60" stroke="#79b8fc"/></g>
+<text x="47" y="258" fill="#95edbb" font-size="27">&gt;</text>
+<g transform="translate(80 229)" clip-path="url(#b)"><text y="29" font-size="27" fill="#95edbb" textLength="640" lengthAdjust="spacingAndGlyphs">Web + iOS / React · TypeScript · SwiftUI</text></g>
+<rect class="cursor" x="722" y="235" width="14" height="28" fill="#91efbb"/>
+<g stroke="#91efbb" fill="none" stroke-width="12" stroke-linecap="square"><path class="prompt" d="M926 135l42 42-42 42"/><path d="M982 219h60" stroke="#79b8fc"/></g>
 </svg>
