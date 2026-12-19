@@ -1,4 +1,4 @@
-![Hemanth Devarenti — Web and iOS developer](./terminal.svg)
+![Hemanth Devarenti — Web and iOS developer](./intro.svg)
 
 I build web and iPhone apps. My favorite design problem is deciding what someone needs to see at a glance, especially when their phone is locked.
 
