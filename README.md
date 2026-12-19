@@ -1,34 +1,29 @@
-![Hemanth Devarenti, web developer working with React, TypeScript and JavaScript](./horizon.svg)
+![Hemanth Devarenti — Web and iOS developer](./terminal.svg)
 
-I build web and iPhone apps that make complicated choices easier to understand. I like starting with a question someone might actually ask, then designing the screen that answers it.
+I build web and iPhone apps. My favorite design problem is deciding what someone needs to see at a glance, especially when their phone is locked.
 
-## [hourArc](https://github.com/Hemanth632/hourArc)
+## <code>~/projects/hourArc</code>
 
-**How much of this week’s pay am I still waiting for?**
+**[hourArc](https://github.com/Hemanth632/hourArc) tracks hours worked, money received, and the gap between them.** Each shift keeps the rate that applied that day. Payments are recorded separately, so a partial payment updates the balance without changing the shift.
 
-I built hourArc to track shifts and payments separately. A shift records the time worked and the rate that applied that day. When a payment arrives, the dashboard shows what’s still outstanding.
+<a href="https://github.com/Hemanth632/hourArc"><img src="https://raw.githubusercontent.com/Hemanth632/hourArc/main/docs/home.png" alt="Weekly earnings dashboard" width="29%"> &nbsp; <img src="https://raw.githubusercontent.com/Hemanth632/hourArc/main/docs/calendar.png" alt="Shift calendar" width="29%"> &nbsp; <img src="https://raw.githubusercontent.com/Hemanth632/hourArc/main/docs/income.png" alt="Income and payments" width="29%"></a>
 
-The iPhone app pairs a React dashboard with SwiftUI. I used ActivityKit to keep a running shift visible on the Lock Screen and WidgetKit for quick access to the calendar and income views.
+I paired a React dashboard with SwiftUI. ActivityKit keeps a running shift visible on the Lock Screen, and WidgetKit puts the calendar and income views within a tap.
 
-<a href="https://github.com/Hemanth632/hourArc"><img src="https://raw.githubusercontent.com/Hemanth632/hourArc/main/docs/home.png" alt="Weekly earnings" width="23%"> <img src="https://raw.githubusercontent.com/Hemanth632/hourArc/main/docs/calendar.png" alt="Shift calendar" width="23%"> <img src="https://raw.githubusercontent.com/Hemanth632/hourArc/main/docs/income.png" alt="Income and payments" width="23%"></a>
+`SwiftUI` `TypeScript` `React` `Cloudflare Workers`
 
-`SwiftUI` · `TypeScript` · `React` · `Cloudflare Workers`
+## <code>~/projects/career-compass</code>
 
+**Career Compass** helps students prepare for interviews. Preetish Majumdar and I built an Android app with aptitude quizzes and company profiles. Its Python service makes predictions from 14 inputs, including internships, projects, and aptitude scores.
 
-## Career Compass
+`Android` `Java` `Python` `Flask`
 
-**What can I work on before my next interview?**
+## <code>$ ls experiments/</code>
 
-Preetish Majumdar and I built Career Compass to help students explore that question. The Android app includes aptitude quizzes and company profiles. The Python service uses a prediction model that considers 14 inputs, including internships, projects, and aptitude scores.
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [Recurring Event Generator](https://github.com/Hemanth632/think41-) | Highlights the dates in a repeating schedule that fall inside a chosen window. | React · JavaScript |
+| [Store Rating App](https://github.com/Hemanth632/-Roxiler-Systems-fullstack-Coding-Challenge-) | Gives customers, owners, and administrators separate views of store ratings. | TypeScript · React |
+| [Digit Frequency Counter](https://github.com/Hemanth632/hemanth/blob/main/pps%20lab) | Counts each digit in a single pass through a text stream. | C |
 
-`Android` · `Java` · `Python` · `Flask`
-
-## Three smaller builds
-
-| Project | The question behind it | Code |
-| :--- | :--- | :--- |
-| [Recurring Event Generator](https://github.com/Hemanth632/think41-) | Which of the next 12 Friday meetings fall in March? Choose a time window to highlight the matching dates. | React · JavaScript |
-| [Store Rating App](https://github.com/Hemanth632/-Roxiler-Systems-fullstack-Coding-Challenge-) | What should change when a customer, a store owner, or an administrator signs in? Each role gets its own view of the ratings. | TypeScript · React |
-| [Digit Frequency Counter](https://github.com/Hemanth632/hemanth/blob/main/pps%20lab) | How often does each digit appear in a stream of text? A single pass keeps ten running counts. | C |
-
-[Browse my repositories →](https://github.com/Hemanth632?tab=repositories)
+[Browse all repositories →](https://github.com/Hemanth632?tab=repositories)
