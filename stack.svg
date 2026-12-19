@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="100" viewBox="0 0 1100 100">
+<title>SwiftUI, React, TypeScript and Cloudflare Workers</title>
+<style>text{font:26px monospace;fill:#d8e9ef}@media(prefers-reduced-motion:no-preference){.spin{animation:rotate 16s infinite linear}.lift{animation:up 3s infinite ease-in-out alternate}.cloud{animation:up 3s 1s infinite ease-in-out alternate}.pulse{animation:glint 3s ease-in-out infinite alternate}}@keyframes rotate{to{transform:rotate(360deg)}}@keyframes up{to{transform:translateY(-6px)}}@keyframes glint{to{fill:#184b71}}</style>
+<rect width="1100" height="100" fill="#101820" rx="15"/>
+<g transform="translate(54 52)"><g class="lift" fill="none" stroke="#ff996f" stroke-width="5" stroke-linejoin="round"><path d="M-30 -6L0 -23L30 -6L0 11Z M-30 6L0 23L30 6"/></g></g><text x="100" y="60">SwiftUI</text>
+<g transform="translate(300 50)" stroke="#79d9fd" stroke-width="3" fill="none"><g class="spin"><ellipse rx="32" ry="12"/><ellipse rx="32" ry="12" transform="rotate(60)"/><ellipse rx="32" ry="12" transform="rotate(-60)"/><circle r="4" fill="#79d9fd"/></g></g><text x="345" y="60">React</text>
+<rect class="pulse" x="477" y="22" width="56" height="56" fill="#246da5" rx="8"/><text x="492" y="63">TS</text><text x="551" y="60">TypeScript</text>
+<g class="cloud"><path d="M779 67a14 14 0 0 1 0 -28a23 23 0 0 1 43 6a11 11 0 0 1 0 22Z" stroke="#9be7b9" stroke-width="5" fill="none"/></g><text x="854" y="60">Cloudflare</text></svg>
