@@ -2,7 +2,7 @@
 
 I build web and iPhone apps. I’m currently working on **hourArc**, a way to check what you earned, what arrived and what’s still outstanding.
 
-[Portfolio](https://hemanth632.github.io/) · [Résumé (PDF)](https://hemanth632.github.io/Hemanth-Devarenti.pdf) · [Engineering notes](https://github.com/Hemanth632/hourArc#engineering-notes)
+[Portfolio](https://hemanth632.github.io/) · [Résumé (PDF)](https://hemanth632.github.io/Hemanth-Devarenti.pdf) · [Engineering notes](https://github.com/Hemanth632/hourArc#engineering-notes) · [Research](https://hemanth632.github.io/career-compass/)
 
 [![hourArc walkthrough with home, calendar and income screens](https://raw.githubusercontent.com/Hemanth632/hourArc/main/docs/showcase.svg)](https://hemanth632.github.io/hourArc/)
 
@@ -21,6 +21,19 @@ I build web and iPhone apps. I’m currently working on **hourArc**, a way to ch
 
 ![SwiftUI, React, TypeScript and Cloudflare](stack.svg)
 
+## <code>$ cd ~/research/career-compass</code>
+
+Preetish Majumdar and I built **[Career Compass](https://hemanth632.github.io/career-compass/)**, an Android prototype for students preparing for interviews. We paired practice quizzes and company profiles with a Flask service for exploring placement predictions.
+
+Our first paper asks how students can find roles that fit their skills. The second explores how they can prepare for those roles or choose further study.
+
+| Publication | Paper |
+| --- | --- |
+| ICOFE 2024 | [Predictive Analytics and Personalized Job Recommendation System](https://doi.org/10.2139/ssrn.5086025) |
+| IJSRET 2025 · 11(5) | [AI-Driven Placement Prediction and Personalized Career Development](https://doi.org/10.5281/zenodo.16608494) |
+
+Both papers list Babu S, Preetish Majumdar and **Devarenti Hemanth**. [Read the research](https://hemanth632.github.io/career-compass/) · [BibTeX](https://hemanth632.github.io/career-compass/papers.bib)
+
 ## <code>$ ls projects/</code>
 
 | Project | What I built | Preview |
@@ -28,8 +41,6 @@ I build web and iPhone apps. I’m currently working on **hourArc**, a way to ch
 | [Recurring Event Generator](https://github.com/Hemanth632/recurring-event-generator) | A date scheduler that handles short months and leap years. | [Schedule](https://hemanth632.github.io/events/) |
 | [Store Rating Platform](https://github.com/Hemanth632/store-rating-platform) | A storefront prototype with customer, owner and administrator views. | [Browse](https://hemanth632.github.io/store/) |
 | [Digit Frequency Counter](https://github.com/Hemanth632/c-programming-exercises) | A single-pass C program with a JavaScript visualization. | [Count](https://hemanth632.github.io/#digits) |
-
-**Career Compass** · Preetish Majumdar and I built an Android app for interview preparation, with aptitude quizzes, company profiles and a Flask prediction service.
 
 ## <code>$ git log --graph</code>
 
