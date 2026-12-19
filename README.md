@@ -1,6 +1,19 @@
 ![Hemanth Devarenti, web developer working with React, TypeScript and JavaScript](./horizon.svg)
 
-I build web apps that make complicated choices easier to understand. I like starting with a question someone might actually ask, then designing the screen that answers it.
+I build web and iPhone apps that make complicated choices easier to understand. I like starting with a question someone might actually ask, then designing the screen that answers it.
+
+## [hourArc](https://github.com/Hemanth632/hourArc)
+
+**How much of this week’s pay am I still waiting for?**
+
+I built hourArc to track shifts and payments separately. A shift records the time worked and the rate that applied that day. When a payment arrives, the dashboard shows what’s still outstanding.
+
+The iPhone app pairs a React dashboard with SwiftUI. I used ActivityKit to keep a running shift visible on the Lock Screen and WidgetKit for quick access to the calendar and income views.
+
+<a href="https://github.com/Hemanth632/hourArc"><img src="https://raw.githubusercontent.com/Hemanth632/hourArc/main/docs/home.png" alt="Weekly earnings" width="23%"> <img src="https://raw.githubusercontent.com/Hemanth632/hourArc/main/docs/calendar.png" alt="Shift calendar" width="23%"> <img src="https://raw.githubusercontent.com/Hemanth632/hourArc/main/docs/income.png" alt="Income and payments" width="23%"></a>
+
+`SwiftUI` · `TypeScript` · `React` · `Cloudflare Workers`
+
 
 ## Career Compass
 
