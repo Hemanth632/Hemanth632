@@ -23,16 +23,23 @@ I build web and iPhone apps. I’m currently working on **hourArc**, a way to ch
 
 ## <code>$ cd ~/research/career-compass</code>
 
-Preetish Majumdar and I built **[Career Compass](https://hemanth632.github.io/career-compass/)**, an Android prototype for students preparing for interviews. We paired practice quizzes and company profiles with a Flask service for exploring placement predictions.
+<a href="https://hemanth632.github.io/career-compass/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./career-compass-mobile.svg">
+    <img src="./career-compass.svg" width="100%" alt="Career Compass illustrated walkthrough. Try a timed reasoning question, review a missed answer and plan a 30-minute coding session.">
+  </picture>
+</a>
 
-Our first paper asks how students can find roles that fit their skills. The second explores how they can prepare for those roles or choose further study.
+<a href="https://hemanth632.github.io/career-compass/#preview"><img src="./read-research.svg" width="224" alt="Try the interactive Career Compass preview"></a>
+
+Preetish Majumdar and I built **Career Compass**, an Android app for interview practice. Our research explored how students can find roles that fit their skills and prepare for the next interview.
 
 | Publication | Paper |
 | --- | --- |
 | ICOFE 2024 | [Predictive Analytics and Personalized Job Recommendation System](https://doi.org/10.2139/ssrn.5086025) |
 | IJSRET 2025 · 11(5) | [AI-Driven Placement Prediction and Personalized Career Development](https://doi.org/10.5281/zenodo.16608494) |
 
-Both papers list Babu S, Preetish Majumdar and **Devarenti Hemanth**. [Read the research](https://hemanth632.github.io/career-compass/) · [BibTeX](https://hemanth632.github.io/career-compass/papers.bib)
+Babu S, Preetish Majumdar and **Devarenti Hemanth** · [Research notes](https://hemanth632.github.io/career-compass/#pubs) · [BibTeX](https://hemanth632.github.io/career-compass/papers.bib)
 
 ## <code>$ ls projects/</code>
 
