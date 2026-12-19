@@ -8,6 +8,7 @@
 }
 @keyframes crawl{from{stroke-dashoffset:100}to{stroke-dashoffset:-7400}}
 @keyframes collect{0%,5%{opacity:.16}8%,100%{opacity:1}}
+@media(prefers-color-scheme:light){rect[width="1110"]{fill:#edf6f3}rect[fill="#20333b"]{fill:#d1e3df}.snake{stroke:#24689a}}
 </style>
 <rect width="1110" height="176" rx="16" fill="#101820"/>
 <rect x="20" y="20" width="14" height="14" rx="3" fill="#20333b"/>
