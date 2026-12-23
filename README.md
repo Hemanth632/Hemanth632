@@ -41,6 +41,19 @@ Preetish Majumdar and I built **Career Compass**, an Android app for interview p
 
 Babu S, Preetish Majumdar and **Devarenti Hemanth** · [Research notes](https://hemanth632.github.io/career-compass/#pubs) · [BibTeX](https://hemanth632.github.io/career-compass/papers.bib)
 
+## <code>$ cd ~/projects/life-savers</code>
+
+<a href="https://github.com/Hemanth632/life-savers">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./life-savers-mobile.svg">
+    <img src="./life-savers.svg" width="100%" alt="Life Savers illustrated walkthrough of the donor workspace, directory and appointments.">
+  </picture>
+</a>
+
+<a href="https://github.com/Hemanth632/life-savers"><img src="./life-savers-source.svg" width="224" alt="View Life Savers source"></a> · [Run locally](https://github.com/Hemanth632/life-savers#run-locally)
+
+Life Savers is a local blood-donation coordination workspace for donor records, hospital requests, center search and donation visits. It uses Python, JavaScript and SQLite.
+
 ## <code>$ cd ~/projects/vision-vault</code>
 
 <a href="https://github.com/Hemanth632/vision-vault">
