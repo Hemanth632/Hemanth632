@@ -45,8 +45,8 @@ Babu S, Preetish Majumdar and **Devarenti Hemanth** · [Research notes](https://
 
 <a href="https://github.com/Hemanth632/life-savers">
   <picture>
-    <source media="(max-width: 600px)" srcset="./life-savers-mobile.svg">
-    <img src="./life-savers.svg" width="100%" alt="Life Savers illustrated walkthrough of the donor workspace, directory and appointments.">
+    <source media="(max-width: 600px)" srcset="./life-savers-preview-mobile.svg">
+    <img src="./life-savers-preview.svg" width="100%" alt="Life Savers illustrated workspace overview.">
   </picture>
 </a>
 
