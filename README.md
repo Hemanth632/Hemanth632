@@ -41,11 +41,23 @@ Preetish Majumdar and I built **Career Compass**, an Android app for interview p
 
 Babu S, Preetish Majumdar and **Devarenti Hemanth** · [Research notes](https://hemanth632.github.io/career-compass/#pubs) · [BibTeX](https://hemanth632.github.io/career-compass/papers.bib)
 
+## <code>$ cd ~/projects/vision-vault</code>
+
+<a href="https://github.com/Hemanth632/vision-vault">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./vision-vault-mobile.svg">
+    <img src="./vision-vault.svg" width="100%" alt="Vision Vault illustrated walkthrough of the image vault, library and Vision Transformer analysis.">
+  </picture>
+</a>
+
+<a href="https://github.com/Hemanth632/vision-vault"><img src="./vision-vault-source.svg" width="224" alt="View Vision Vault source"></a> · [Run locally](https://github.com/Hemanth632/vision-vault#run-locally)
+
+Vision Vault is a local image workspace that uses a pretrained Vision Transformer to classify images and find related entries. It stores the library and editable tags in SQLite.
+
 ## <code>$ ls projects/</code>
 
 | Project | What I built | Preview |
 | --- | --- | --- |
-| [Vision Vault](https://github.com/Hemanth632/vision-vault) | A local Vision Transformer workspace for image classification, tagging and similarity search. | [Setup](https://github.com/Hemanth632/vision-vault#run-locally) |
 | [Recurring Event Generator](https://github.com/Hemanth632/recurring-event-generator) | A date scheduler that handles short months and leap years. | [Schedule](https://hemanth632.github.io/events/) |
 | [Store Rating Platform](https://github.com/Hemanth632/store-rating-platform) | A storefront prototype with customer, owner and administrator views. | [Browse](https://hemanth632.github.io/store/) |
 | [Digit Frequency Counter](https://github.com/Hemanth632/c-programming-exercises) | A single-pass C program with a JavaScript visualization. | [Count](https://hemanth632.github.io/#digits) |
