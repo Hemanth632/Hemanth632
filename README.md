@@ -45,6 +45,7 @@ Babu S, Preetish Majumdar and **Devarenti Hemanth** · [Research notes](https://
 
 | Project | What I built | Preview |
 | --- | --- | --- |
+| [Vision Vault](https://github.com/Hemanth632/vision-vault) | A local Vision Transformer workspace for image classification, tagging and similarity search. | [Setup](https://github.com/Hemanth632/vision-vault#run-locally) |
 | [Recurring Event Generator](https://github.com/Hemanth632/recurring-event-generator) | A date scheduler that handles short months and leap years. | [Schedule](https://hemanth632.github.io/events/) |
 | [Store Rating Platform](https://github.com/Hemanth632/store-rating-platform) | A storefront prototype with customer, owner and administrator views. | [Browse](https://hemanth632.github.io/store/) |
 | [Digit Frequency Counter](https://github.com/Hemanth632/c-programming-exercises) | A single-pass C program with a JavaScript visualization. | [Count](https://hemanth632.github.io/#digits) |
