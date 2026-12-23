@@ -4,9 +4,13 @@ I build web and iPhone apps. I’m currently working on **hourArc**, a way to ch
 
 [Portfolio](https://hemanth632.github.io/) · [Résumé (PDF)](https://hemanth632.github.io/Hemanth-Devarenti.pdf) · [Engineering notes](https://github.com/Hemanth632/hourArc#engineering-notes) · [Research](https://hemanth632.github.io/career-compass/)
 
-[![hourArc walkthrough with home, calendar and income screens](https://raw.githubusercontent.com/Hemanth632/hourArc/main/docs/showcase.svg)](https://hemanth632.github.io/hourArc/)
+<p>
+  <a href="https://hemanth632.github.io/hourArc/"><img src="https://raw.githubusercontent.com/Hemanth632/hourArc/main/docs/showcase.svg" width="100%" alt="hourArc walkthrough with home, calendar and income screens"></a>
+</p>
 
-<a href="https://hemanth632.github.io/hourArc/"><img src="https://raw.githubusercontent.com/Hemanth632/hourArc/main/docs/demo.svg" width="224" alt="Try the hourArc web demo"></a>
+<p>
+  <a href="https://hemanth632.github.io/hourArc/"><img src="https://raw.githubusercontent.com/Hemanth632/hourArc/main/docs/demo.svg" width="224" alt="Try the hourArc web demo"></a>
+</p>
 
 [Source](https://github.com/Hemanth632/hourArc) · [Architecture](https://github.com/Hemanth632/hourArc/blob/main/docs/architecture.md) · [Roadmap](https://github.com/Hemanth632/hourArc#progress-and-roadmap) · [Contribute](https://github.com/Hemanth632/hourArc/blob/main/CONTRIBUTING.md)
 
@@ -23,14 +27,18 @@ I build web and iPhone apps. I’m currently working on **hourArc**, a way to ch
 
 ## <code>$ cd ~/research/career-compass</code>
 
-<a href="https://hemanth632.github.io/career-compass/">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./career-compass-mobile.svg">
-    <img src="./career-compass.svg" width="100%" alt="Career Compass illustrated walkthrough. Try a timed reasoning question, review a missed answer and plan a 30-minute coding session.">
-  </picture>
-</a>
+<p>
+  <a href="https://hemanth632.github.io/career-compass/">
+    <picture>
+      <source media="(max-width: 600px)" srcset="./career-compass-mobile.svg">
+      <img src="./career-compass.svg" width="100%" alt="Career Compass illustrated walkthrough. Try a timed reasoning question, review a missed answer and plan a 30-minute coding session.">
+    </picture>
+  </a>
+</p>
 
-<a href="https://hemanth632.github.io/career-compass/#preview"><img src="./read-research.svg" width="224" alt="Try the interactive Career Compass preview"></a>
+<p>
+  <a href="https://hemanth632.github.io/career-compass/#preview"><img src="./read-research.svg" width="224" alt="Try the interactive Career Compass preview"></a>
+</p>
 
 Preetish Majumdar and I built **Career Compass**, an Android app for interview practice. Our research explored how students can find roles that fit their skills and prepare for the next interview.
 
@@ -43,29 +51,37 @@ Babu S, Preetish Majumdar and **Devarenti Hemanth** · [Research notes](https://
 
 ## <code>$ cd ~/projects/life-savers</code>
 
-<a href="https://github.com/Hemanth632/life-savers">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./life-savers-preview-mobile.svg">
-    <img src="./life-savers-preview.svg" width="100%" alt="Life Savers illustrated workspace overview.">
-  </picture>
-</a>
+<p>
+  <a href="https://github.com/Hemanth632/life-savers">
+    <picture>
+      <source media="(max-width: 600px)" srcset="./life-savers-preview-mobile.svg">
+      <img src="./life-savers-preview.svg" width="100%" alt="Life Savers illustrated workspace overview.">
+    </picture>
+  </a>
+</p>
 
-<a href="https://github.com/Hemanth632/life-savers"><img src="./life-savers-source.svg" width="224" alt="View Life Savers source"></a> · [Run locally](https://github.com/Hemanth632/life-savers#run-locally)
+<p>
+  <a href="https://github.com/Hemanth632/life-savers"><img src="./life-savers-source.svg" width="224" alt="View Life Savers source"></a>
+</p>
 
-Life Savers is a local blood-donation coordination workspace for donor records, hospital requests, center search and donation visits. It uses Python, JavaScript and SQLite.
+Life Savers is a local blood-donation coordination workspace for donor records, hospital requests, center search and donation visits. It uses Python, JavaScript and SQLite. [Run locally](https://github.com/Hemanth632/life-savers#run-locally).
 
 ## <code>$ cd ~/projects/vision-vault</code>
 
-<a href="https://github.com/Hemanth632/vision-vault">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./vision-vault-mobile.svg">
-    <img src="./vision-vault.svg" width="100%" alt="Vision Vault illustrated walkthrough of the image vault, library and Vision Transformer analysis.">
-  </picture>
-</a>
+<p>
+  <a href="https://github.com/Hemanth632/vision-vault">
+    <picture>
+      <source media="(max-width: 600px)" srcset="./vision-vault-mobile.svg">
+      <img src="./vision-vault.svg" width="100%" alt="Vision Vault illustrated walkthrough of the image vault, library and Vision Transformer analysis.">
+    </picture>
+  </a>
+</p>
 
-<a href="https://github.com/Hemanth632/vision-vault"><img src="./vision-vault-source.svg" width="224" alt="View Vision Vault source"></a> · [Run locally](https://github.com/Hemanth632/vision-vault#run-locally)
+<p>
+  <a href="https://github.com/Hemanth632/vision-vault"><img src="./vision-vault-source.svg" width="224" alt="View Vision Vault source"></a>
+</p>
 
-Vision Vault is a local image workspace that uses a pretrained Vision Transformer to classify images and find related entries. It stores the library and editable tags in SQLite.
+Vision Vault is a local image workspace that uses a pretrained Vision Transformer to classify images and find related entries. It stores the library and editable tags in SQLite. [Run locally](https://github.com/Hemanth632/vision-vault#run-locally).
 
 ## <code>$ ls projects/</code>
 
@@ -80,6 +96,7 @@ Vision Vault is a local image workspace that uses a pretrained Vision Transforme
 [TC39 Temporal · PR #3349](https://github.com/tc39/proposal-temporal/pull/3349) · Submitted a fix for reversed past and future labels in the countdown example.
 
 ![Public contribution days and language breakdown](signals.svg)
+
 ![Animated path across my public contribution calendar](activity.svg)
 
 <details>
