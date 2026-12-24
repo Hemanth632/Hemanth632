@@ -61,10 +61,10 @@ Babu S, Preetish Majumdar and **Devarenti Hemanth** · [Research notes](https://
 </p>
 
 <p>
-  <a href="https://github.com/Hemanth632/life-savers"><img src="./life-savers-source.svg" width="224" alt="View Life Savers source"></a>
+  <a href="https://hemanth632.github.io/life-savers/"><img src="./life-savers-demo.svg" width="224" alt="Try the Life Savers interactive demo"></a>
 </p>
 
-Life Savers is a local blood-donation coordination workspace for donor records, hospital requests, center search and donation visits. It uses Python, JavaScript and SQLite. [Run locally](https://github.com/Hemanth632/life-savers#run-locally).
+Life Savers is a blood-donation coordination workspace for donor records, hospital requests, center search and donation visits. It uses Python, JavaScript and SQLite. [Source](https://github.com/Hemanth632/life-savers) · [Run locally](https://github.com/Hemanth632/life-savers#run-locally).
 
 ## <code>$ cd ~/projects/vision-vault</code>
 
